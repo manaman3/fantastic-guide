@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="e87fa179-5494-40ca-ab55-07538709a33e">
+  <producedTypes>
+    <objectType typeId="f50ca896-01ed-4791-bc2d-4af4256707e1" valueTypeId="c07f49a3-5e68-493f-bdcd-a6406895be3c"/>
+    <refType typeId="c68bd629-7fc3-463a-950c-410d7ee888a2" valueTypeId="386af80c-4306-48ad-9fea-51ba64f82803"/>
+    <selectionType typeId="a9628b03-3cf2-4012-86ec-298417abadd8" valueTypeId="b017a4c9-41a7-4467-8106-21fdf07a4b29"/>
+    <listType typeId="93d93d27-5b13-4c36-bebc-a5604fff78c2" valueTypeId="1bd5d10c-9c56-4077-83a9-67af89414288"/>
+    <managerType typeId="12258ebc-4306-44c7-8630-4199c92ec168" valueTypeId="edd8920e-450e-4ecb-8d41-29d4e3a958a9"/>
+  </producedTypes>
+  <name>Справочник1</name>
+  <synonym>
+    <key>ru</key>
+    <value>Справочник1</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Справочник1.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Справочник1.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+</mdclass:Catalog>
